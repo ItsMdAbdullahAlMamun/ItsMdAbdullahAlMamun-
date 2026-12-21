@@ -1,6 +1,6 @@
-![I am Md. Abdullah Al Mamun](https://github.com/ItsMdAbdullahAlMamun/ItsMdAbdullahAlMamun-/blob/main/code.png)
+![I am Md Abdullah Al Mamun](https://github.com/ItsMdAbdullahAlMamun/ItsMdAbdullahAlMamun-/blob/main/code.png)
 
-<h1 align="center">Hi 👋, I'm Md. Abdullah Al Mamun(Tutul)</h1>
+<h1 align="center">Hi 👋, I'm Md Abdullah Al Mamun(Tutul)</h1>
 <h3 align="center">Programmer | AI Automation Engineer | Web Designer | Content Creator</h3>
 <h4 align="center">Co-founder & Chief Operating Officer at AgencyHub</h4>
 
@@ -33,7 +33,7 @@ Skills: C / C++ / Java / PYTHON/ BOOTSTRAP / REACT / JS / HTML / CSS
 <a href="https://twitter.com/Mamun4Abdullah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/ItsMdAbdullahAlMamun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
 <a href="https://codepen.io/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Md. Abdullah Al Mamun" height="30" width="40" /></a>
+<a href="https://www.youtube.com/channel/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Md Abdullah Al Mamun" height="30" width="40" /></a>
 <a href="https://instagram.com/ItsMdAbdullahAlMamun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
 <a href="https://dribbble.com/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
 <a href="https://www.behance.net/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="ItsMdAbdullahAlMamun" height="30" width="40" /></a>
@@ -82,17 +82,17 @@ Skills: C / C++ / Java / PYTHON/ BOOTSTRAP / REACT / JS / HTML / CSS
 
 <p align="center">
   <a href="https://github.com/ItsMdAbdullahAlMamun">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsMdAbdullahAlMamun&theme=radical" alt="Md. Abdullah Al Mamun's GitHub Contribution"/>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsMdAbdullahAlMamun&theme=radical" alt="Md Abdullah Al Mamun's GitHub Contribution"/>
   </a>
 </p>
 
 <a> 
-    <a href="https://github.com/ItsMdAbdullahAlMamun"><img alt="Harun's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ItsMdAbdullahAlMamun&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/ItsMdAbdullahAlMamun"><img alt="Md. Abdullah Al Mamun's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ItsMdAbdullahAlMamun&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
+    <a href="https://github.com/ItsMdAbdullahAlMamun"><img alt="Md Abdullah Al Mamun's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ItsMdAbdullahAlMamun&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
+  <a href="https://github.com/ItsMdAbdullahAlMamun"><img alt="Md Abdullah Al Mamun's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ItsMdAbdullahAlMamun&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
   <br/>
 </a>
 
-![Harun's Graph](https://github-readme-activity-graph.vercel.app/graph?username=ItsMdAbdullahAlMamun&custom_title=Harun's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+![Md Abdullah Al Mamun's Graph](https://github-readme-activity-graph.vercel.app/graph?username=ItsMdAbdullahAlMamun&custom_title=Md Abdullah Al Mamun's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
 
 <br/>
 
